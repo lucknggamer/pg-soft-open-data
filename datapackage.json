@@ -1,0 +1,128 @@
+{
+  "name": "pg-soft-game-specifications",
+  "title": "PG Soft game specifications and demo test records",
+  "version": "2026-12-26",
+  "homepage": "https://pgdemohub.app/research/pg-soft-rtp-analysis/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PG Soft games",
+      "path": "https://www.pgsoft.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "catalog-csv",
+      "path": "pg-soft-catalog.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "game_id",
+            "type": "string"
+          },
+          {
+            "name": "game",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "rtp_percent",
+            "type": "number"
+          },
+          {
+            "name": "hit_rate_percent",
+            "type": "number"
+          },
+          {
+            "name": "volatility",
+            "type": "string"
+          },
+          {
+            "name": "max_win_multiple",
+            "type": "number"
+          },
+          {
+            "name": "release_date",
+            "type": "date"
+          },
+          {
+            "name": "feature_buy",
+            "type": "string"
+          },
+          {
+            "name": "demo_check",
+            "type": "date"
+          },
+          {
+            "name": "demo_language",
+            "type": "string"
+          },
+          {
+            "name": "source_pdf",
+            "type": "string"
+          },
+          {
+            "name": "source_json",
+            "type": "string"
+          },
+          {
+            "name": "other_json_rtp_percent",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "plays",
+            "type": "integer"
+          },
+          {
+            "name": "credits_per_play",
+            "type": "number"
+          },
+          {
+            "name": "starting_credits",
+            "type": "integer"
+          },
+          {
+            "name": "ending_credits",
+            "type": "number"
+          },
+          {
+            "name": "net_credits",
+            "type": "number"
+          },
+          {
+            "name": "test_completed",
+            "type": "datetime"
+          },
+          {
+            "name": "demo_spins",
+            "type": "string"
+          },
+          {
+            "name": "test_browser",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "game_id"
+      }
+    },
+    {
+      "name": "catalog-json",
+      "path": "pg-soft-catalog.json",
+      "format": "json"
+    }
+  ]
+}

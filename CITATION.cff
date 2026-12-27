@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when using the data."
+type: dataset
+title: "PG Soft game specifications and demo test records"
+authors:
+  - name: "PGDemoHub"
+url: "https://pgdemohub.app/research/pg-soft-rtp-analysis/"
+version: "2026-12-26"
+date-released: 2026-12-26
+license: CC-BY-4.0
